@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and manually installed project packages
+.venv/
+.python_packages/
+
+# Temporary browser profiles/logs created during export experiments
+chrome-profile-test*/
+edge-profile-test*/
+results/chrome_stdout.txt
+results/chrome_stderr.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+plotly
+kaleido==0.2.1
+matplotlib
+git+https://github.com/ucscXena/xenaPython
